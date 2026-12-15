@@ -1,3 +1,5 @@
+> **历史记录**　以下为迁移前的进度快照。最新记录请看各仓库的进度页。 [前往学习导航](https://github.com/wxyzxiao/systems-learning#readme)
+
 # 学习进度
 
 **下一讲：[OS-01 操作系统接口](os/lectures/OS-01.md)**。先读讲义和 cat.c，画出用户程序、内核和硬件的关系。尚无独立作答记录。

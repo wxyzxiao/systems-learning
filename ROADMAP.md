@@ -1,3 +1,5 @@
+> **历史记录**　以下为原计划。固定周次与项目里程碑已暂停。 [前往学习导航](https://github.com/wxyzxiao/systems-learning#readme)
+
 # 第一轮 · 2026-12-14 至 2027-02-28
 
 [当前进度](PROGRESS.md) · [OS 课表](os/README.md) · [DS 课表](ds/README.md) · [项目阶段](project/README.md)
